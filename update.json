@@ -1,0 +1,7 @@
+{
+  "version": "0.48.7",
+  "versionCode": 59,
+  "size": 144911,
+  "sha256": "ddad1ae39a79462a61e9507e94a39d0f88c094099aca00912abc6839084d3220",
+  "notes": "改善内更网络兼容性。优先通过 GitHub 文件 API 检查和下载安装包，失败时尝试 Releases 链路。"
+}
