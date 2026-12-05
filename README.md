@@ -1,8 +1,11 @@
-# Muse Android v0.54.1
+# Muse Android v0.54.2
 
-[下载安装包](https://github.com/UtadaWzw/Muse-Android-Updates/releases/download/v0.54.1/Muse-Android-v0.54.1.apk)
+[下载安装包](https://github.com/UtadaWzw/Muse-Android-Updates/releases/download/v0.54.2/Muse-Android-v0.54.2.apk)
 
 本次修复
+修复安卓取链与跨平台搜索被过短时限截断的问题；慢响应继续等待，备用源约 1.2 秒后并行准备，限制并发并支持取消；保留尚未完成的结果供备用切换复用。初次音频连接保留 12 秒等待余量；新解析的链接无法播放时直接切备用，缓存失效仍可刷新一次；区分接口连接异常与无可用资源。
+
+此前修复
 修复 v0.54.0 安卓资源路由未开放缓存脚本，导致 findCachedPlaybackLink is not defined、在线歌曲无法播放的问题；缓存组件异常时降级继续播放；新增安卓资源清单和缓存组件缺失场景检查。
 
 此前更新
@@ -42,6 +45,6 @@ Pad 保留歌词显示按钮，关闭歌词后封面和控件居中，隐藏歌�
 • 操作提示使用独立区域，加入淡入淡出，约 3 秒后自动消失。
 • 支持“设置 → 软件更新”，优先使用 GitHub 文件 API，失败后尝试 Releases；安装前校验完整性和签名。
 
-沿用原签名，可覆盖安装；版本 v0.54.1，构建号 69。
+沿用原签名，可覆盖安装；版本 v0.54.2，构建号 70。
 
 本仓库只保留最新安装包、整合说明及应用内更新信息。
