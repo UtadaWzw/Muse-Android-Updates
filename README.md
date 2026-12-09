@@ -1,20 +1,21 @@
 # Muse Android
 
-当前版本 **v0.62.8**，构建号 **89**。支持 Android 8 及以上手机和 Pad。
+当前版本 **v0.62.9**，构建号 **90**。支持 Android 8 及以上手机和 Pad。
 
-[下载最新版 APK](https://github.com/UtadaWzw/Muse-Android-Updates/releases/latest/download/Muse-Android-v0.62.8.apk) · [完整累计更新说明](https://github.com/UtadaWzw/Muse-Android-Updates/releases/latest)
+[下载最新版 APK](https://github.com/UtadaWzw/Muse-Android-Updates/raw/refs/heads/main/apk/Muse-Android-v0.62.9.apk) · [历史 Release](https://github.com/UtadaWzw/Muse-Android-Updates/releases)
 
 沿用原应用 ID、签名及数据格式。安卓源码保持私有，本仓库分发 APK 与更新信息。
 
 ## 本次更新
 
-- 统一收藏、歌单及队列操作规则，保存失败保留原状态，连续收藏操作按顺序执行。
-- 优化播放器动画完成、回弹和 Pad 队列手势取消清理；修复直接进入队列时的残留封面，取消左右滑动封面切歌。
-- 提示与平台选择菜单加入局部磨砂，适配深浅主题和减少动态效果；改善封面缓存与释放，统一音源冷却配置。
-- 通过 33 项核心测试及桌面 WebView2 回归；本轮 ADB 不可用，未完成真机验证。
+- 异步搜索保留旧内容，统一搜索和歌词请求会话，防止过期结果覆盖。
+- 统一菜单、抽屉、嵌套返回、背景交互锁和焦点恢复。
+- 刷新复用歌单行与封面，统一页面、菜单和抽屉动效。
+- 明暗主题加入渐变染色、细描边和高光，小菜单与提示使用局部毛玻璃。
+- 43 项核心测试、桌面 WebView2 回归、签名及打包资源校验通过；尚未完成 Pad 真机验证。
 
 ## 已整合功能
 
 Pad 固定双栏、原位播放队列、四边圆角卡片与封面交接；多音源排序/备用、音质回退、链接缓存和预加载，保留收藏原平台；歌曲/歌单多选、批量收藏/复制/移动/移出及拖动排序；洛雪、QQ/网易分享歌单、本地文件/文件夹和 LRC 导入；歌词跟随、翻译对齐与逐曲校时；后台锁屏控制、深浅主题、高刷新率窗口请求、后台重入/白屏保护、内更哈希校验。
 
-更新信息见 [update.json](update.json)。历史说明整合在本次 Release 中。实际刷新率和帧率受系统与设备影响。
+应用内更新优先读取本仓库 [update.json](update.json) 并下载 apk 目录中的对应安装包。实际刷新率和帧率受系统与设备影响。
