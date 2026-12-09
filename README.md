@@ -1,19 +1,16 @@
 # Muse Android
 
-当前版本 **v0.62.6**，构建号 **87**。支持 Android 8 及以上手机和 Pad。
+当前版本 **v0.62.7**，构建号 **88**。支持 Android 8 及以上手机和 Pad。
 
-[下载最新版 APK](https://github.com/UtadaWzw/Muse-Android-Updates/releases/latest/download/Muse-Android-v0.62.6.apk) · [完整累计更新说明](https://github.com/UtadaWzw/Muse-Android-Updates/releases/latest)
+[下载最新版 APK](https://github.com/UtadaWzw/Muse-Android-Updates/releases/latest/download/Muse-Android-v0.62.7.apk) · [完整累计更新说明](https://github.com/UtadaWzw/Muse-Android-Updates/releases/latest)
 
 原应用 ID、签名和数据格式保持兼容，可直接覆盖安装。本仓库只分发 APK 和更新信息，安卓源码保持私有。
 
 ## 本次更新
 
-- Pad 固定左封面/控件、右歌词，左栏上滑切换原位队列、顶部下滑返回；主界面队列进入同一双栏详情。队列与歌词共享背景，取消独立浮窗。手机保留歌词开关。
-- 优化四边圆角收起与播放栏末段交接，修复跟手停留时控件消失；播放和暂停时封面平滑变大/变小。
-- 去掉顶部收起三角，菜单移至底部；修复榜单/歌单标题先显示再闪烁、多选拖动时额外√；记住播放模式。
-- 新增共同播放实验选项，通话及显式暂停仍有效，系统可能继续限制同时发声。
-
-已通过核心和完整安卓交互回归、手机/横竖 Pad 布局、动画交接及渲染预算检查。Pad 短时真机检查仍有长帧，最后无干扰整套触摸复测待完成；没有承诺全场景固定帧率。
+- 改善播放详情四边收起时的封面交接。封面持续留在圆角卡片内，并与迷你播放栏自然衔接。
+- 优化下拉跟手、回弹与快速反向时的动画接续。
+- 通过 16 项核心测试与 6 组 WebView 回归，覆盖手机和横竖 Pad。
 
 ## 已整合功能
 
