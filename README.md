@@ -1,14 +1,18 @@
 # Muse Android
 
-**v0.64.5 · 构建 97**　适用于 Android 8.0 及以上手机和平板。
+**v0.64.6 · 构建 98**　适用于 Android 8.0 及以上手机和平板。
 
 > **升级前请确认原始音乐已备份。** 从 v0.64.0 之前的版本升级后，Muse 会清理应用内导入的本地音乐副本、对应歌词与校时，以及收藏和歌单中的本地条目。设备上的原文件、在线收藏、歌单和音源配置会保留。若某首歌只剩应用内的副本，请先备份再升级。
 
-[下载 Muse Android v0.64.5](https://github.com/UtadaWzw/Muse-Android-Updates/releases/download/v0.64.5/Muse-Android-v0.64.5.apk) · [备用下载](https://github.com/UtadaWzw/Muse-Android-Updates/raw/refs/heads/main/apk/Muse-Android-v0.64.5.apk) · [更新说明](https://github.com/UtadaWzw/Muse-Android-Updates/releases/tag/v0.64.5)
+[下载 Muse Android v0.64.6](https://github.com/UtadaWzw/Muse-Android-Updates/releases/download/v0.64.6/Muse-Android-v0.64.6.apk) · [备用下载](https://github.com/UtadaWzw/Muse-Android-Updates/raw/refs/heads/main/apk/Muse-Android-v0.64.6.apk) · [更新说明](https://github.com/UtadaWzw/Muse-Android-Updates/releases/tag/v0.64.6)
 
 已有用户可在「设置 → 软件更新」检查更新，或下载 APK 直接覆盖安装。请勿先卸载旧版或清除应用数据。
 
 ## 本次更新
+
+优化播放详情和播放队列首次展开的动画，减少长队列首屏加载量，缩短页面切换过渡。手机竖屏下，歌名和歌手移到收藏按钮左侧。取消顶部下拉箭头，下滑或按系统返回键即可收起详情。
+
+## 操作提示
 
 设置中选择「全局材质 → 通透玻璃 · 液态」，可让侧栏、搜索框、迷你播放栏、播放详情和操作面板使用带高光的半透明材质。保留原有材质偏好。多选入口随歌单滚走，进入多选后固定。歌曲操作首页移除关闭按钮，下拉面板、点外侧或按返回键都可以收起。
 
@@ -40,4 +44,4 @@
 
 应用 ID 为 `app.muse.player`，沿用原签名。[更新清单](update.json) 和 [APK 目录](apk/) 供应用内更新使用。GitHub Releases 提供备用下载。
 
-APK SHA-256 为 `1e64e8b97fe973fbe6fc6e94674f94eec8b27261fe150f44c364eef450eb2524`。
+APK SHA-256 为 `d3586d0576e8715e469961f239dfe37862e0712edf80e915733111e88b542554`。
