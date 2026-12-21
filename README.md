@@ -1,16 +1,16 @@
 # Muse Android
 
-**v0.64.3 · 构建 95**　适用于 Android 8.0 及以上手机和平板。
+**v0.64.4 · 构建 96**　适用于 Android 8.0 及以上手机和平板。
 
 > **升级前请确认原始音乐已备份。** 从 v0.64.0 之前的版本升级后，Muse 会清理应用内导入的本地音乐副本、对应歌词与校时，以及收藏和歌单中的本地条目。设备上的原文件、在线收藏、歌单和音源配置会保留。若某首歌只剩应用内的副本，请先备份再升级。
 
-[下载 Muse Android v0.64.3](https://github.com/UtadaWzw/Muse-Android-Updates/releases/download/v0.64.3/Muse-Android-v0.64.3.apk) · [备用下载](https://github.com/UtadaWzw/Muse-Android-Updates/raw/refs/heads/main/apk/Muse-Android-v0.64.3.apk) · [更新说明](https://github.com/UtadaWzw/Muse-Android-Updates/releases/tag/v0.64.3)
+[下载 Muse Android v0.64.4](https://github.com/UtadaWzw/Muse-Android-Updates/releases/download/v0.64.4/Muse-Android-v0.64.4.apk) · [备用下载](https://github.com/UtadaWzw/Muse-Android-Updates/raw/refs/heads/main/apk/Muse-Android-v0.64.4.apk) · [更新说明](https://github.com/UtadaWzw/Muse-Android-Updates/releases/tag/v0.64.4)
 
 已有用户可在「设置 → 软件更新」检查更新，或下载 APK 直接覆盖安装。请勿先卸载旧版或清除应用数据。
 
 ## 本次更新
 
-侧栏精简为四个入口，「我喜欢」保留在「歌单」中。修复手指轻微移动时点排行榜等入口没有反应的问题。下拉播放详情时，卡片、封面和歌曲信息一起缩回迷你播放栏。轻拉松手会回弹。队列按钮移到「⋮」左侧，仍可在封面位置切换队列。长队列按可见范围加载。
+播放详情中的歌名和歌手移到封面上方，封面跟随卡片缩回迷你播放栏。修复展开时封面短暂消失，取消迷你播放栏进度条。歌曲操作改用贴底面板。侧栏收窄，点击外侧、左滑或按返回键关闭。下拉选项在应用内展开。歌单页点「导入」即可粘贴链接或选择洛雪歌单文件。
 
 ## 手机操作
 
@@ -36,4 +36,4 @@
 
 应用 ID 为 `app.muse.player`，沿用原签名。[更新清单](update.json) 和 [APK 目录](apk/) 供应用内更新使用。GitHub Releases 提供备用下载。
 
-APK SHA-256 为 `8aec826160460a76fa74c2309b58e2baa9f9b0e9800adbbcc72087bbc623a009`。
+APK SHA-256 为 `a11726eee298e3f4c733abf64dbb0f53efff9ebe12ef39599e8aced4b5a2a5e7`。
