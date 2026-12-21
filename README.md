@@ -1,14 +1,18 @@
 # Muse Android
 
-**v0.64.9 · 构建 101**　适用于 Android 8.0 及以上手机和平板。
+**v0.65.0 · 构建 102**　适用于 Android 8.0 及以上手机和平板。
 
 > **升级前请确认原始音乐已备份。** 从 v0.64.0 之前的版本升级后，Muse 会清理应用内导入的本地音乐副本、对应歌词与校时，以及收藏和歌单中的本地条目。设备上的原文件、在线收藏、歌单和音源配置会保留。若某首歌只剩应用内的副本，请先备份再升级。
 
-[下载 Muse Android v0.64.9](https://github.com/UtadaWzw/Muse-Android-Updates/releases/download/v0.64.9/Muse-Android-v0.64.9.apk) · [备用下载](https://github.com/UtadaWzw/Muse-Android-Updates/raw/refs/heads/main/apk/Muse-Android-v0.64.9.apk) · [更新说明](https://github.com/UtadaWzw/Muse-Android-Updates/releases/tag/v0.64.9)
+[下载 Muse Android v0.65.0](https://github.com/UtadaWzw/Muse-Android-Updates/releases/download/v0.65.0/Muse-Android-v0.65.0.apk) · [备用下载](https://github.com/UtadaWzw/Muse-Android-Updates/raw/refs/heads/main/apk/Muse-Android-v0.65.0.apk) · [更新说明](https://github.com/UtadaWzw/Muse-Android-Updates/releases/tag/v0.65.0)
 
 已有用户可在「设置 → 软件更新」检查更新，或下载 APK 直接覆盖安装。请勿先卸载旧版或清除应用数据。
 
 ## 本次更新
+
+播放详情收起时，再点迷你播放栏的歌名区域即可从当前位置展开。下拉回弹时也能继续拖动。提前测量封面和控件位置，减少动画中的重复布局，并优化连续切换页面、开关队列和拖动歌曲操作面板的响应。
+
+## 播放界面与材质
 
 修复快速滚动歌单时侧栏手势未结束、透明遮罩挡住点击的问题。四种材质均恢复完整展开动画，详情改为在手机页面内展开。侧栏手势取消时立即释放触摸，动画初始化失败时清理残留层。玻璃播放栏使用封面配色与高光，避免实时模糊滚动中的歌单。设置内可复制本次运行的播放界面诊断信息，不含歌曲信息，不会自动上传。
 
@@ -52,4 +56,4 @@
 
 应用 ID 为 `app.muse.player`，沿用原签名。[更新清单](update.json) 和 [APK 目录](apk/) 供应用内更新使用。GitHub Releases 提供备用下载。
 
-APK SHA-256 为 `a788d1cd7f0850976de44ebcc8a39ddba6eaeb2688ac4813cc61ccf20774056e`。
+APK SHA-256 为 `2b5af56eb0d823776c0ef288145e239b49a665966141172b49ffae7116d4978f`。
