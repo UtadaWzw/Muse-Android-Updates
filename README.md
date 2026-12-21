@@ -1,14 +1,18 @@
 # Muse Android
 
-**v0.64.6 · 构建 98**　适用于 Android 8.0 及以上手机和平板。
+**v0.64.7 · 构建 99**　适用于 Android 8.0 及以上手机和平板。
 
 > **升级前请确认原始音乐已备份。** 从 v0.64.0 之前的版本升级后，Muse 会清理应用内导入的本地音乐副本、对应歌词与校时，以及收藏和歌单中的本地条目。设备上的原文件、在线收藏、歌单和音源配置会保留。若某首歌只剩应用内的副本，请先备份再升级。
 
-[下载 Muse Android v0.64.6](https://github.com/UtadaWzw/Muse-Android-Updates/releases/download/v0.64.6/Muse-Android-v0.64.6.apk) · [备用下载](https://github.com/UtadaWzw/Muse-Android-Updates/raw/refs/heads/main/apk/Muse-Android-v0.64.6.apk) · [更新说明](https://github.com/UtadaWzw/Muse-Android-Updates/releases/tag/v0.64.6)
+[下载 Muse Android v0.64.7](https://github.com/UtadaWzw/Muse-Android-Updates/releases/download/v0.64.7/Muse-Android-v0.64.7.apk) · [备用下载](https://github.com/UtadaWzw/Muse-Android-Updates/raw/refs/heads/main/apk/Muse-Android-v0.64.7.apk) · [更新说明](https://github.com/UtadaWzw/Muse-Android-Updates/releases/tag/v0.64.7)
 
 已有用户可在「设置 → 软件更新」检查更新，或下载 APK 直接覆盖安装。请勿先卸载旧版或清除应用数据。
 
 ## 本次更新
+
+修复歌单快速滚动后点迷你播放栏歌曲信息偶尔无响应的问题。保留横滑切歌和上滑展开。详情动画中断后会自动清理过渡层。
+
+## 播放详情
 
 优化播放详情和播放队列首次展开的动画，减少长队列首屏加载量，缩短页面切换过渡。手机竖屏下，歌名和歌手移到收藏按钮左侧。取消顶部下拉箭头，下滑或按系统返回键即可收起详情。
 
@@ -44,4 +48,4 @@
 
 应用 ID 为 `app.muse.player`，沿用原签名。[更新清单](update.json) 和 [APK 目录](apk/) 供应用内更新使用。GitHub Releases 提供备用下载。
 
-APK SHA-256 为 `d3586d0576e8715e469961f239dfe37862e0712edf80e915733111e88b542554`。
+APK SHA-256 为 `78f3529b55ad00578b0e65ac4d4fe44ce7f7bd0660c5e66492cdf0c4646c210f`。
